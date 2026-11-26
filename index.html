@@ -37,7 +37,7 @@
       (() => {
         const frame = document.getElementById('woody-app');
         const destination = new URL(frame.src);
-        const paths = new Set(['/', '/watch.html', '/users.html', '/sala.html', '/filmes.html', '/programas.html', '/resumos.html', '/login.html', '/device-limit.html']);
+        const paths = new Set(['/', '/watch.html', '/users.html', '/sala.html', '/futebol.html', '/filmes.html', '/programas.html', '/resumos.html', '/login.html', '/device-limit.html']);
         const query = new URLSearchParams(window.location.search);
         const route = query.getAll('woody-path');
         query.delete('woody-path');
