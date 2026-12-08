@@ -29,7 +29,7 @@
         id="woody-app"
         title="Woody TV — televisão em direto"
         src="https://woody-tv.onrender.com/"
-        allow="fullscreen; autoplay; encrypted-media; picture-in-picture; screen-wake-lock; storage-access"
+        allow="fullscreen; autoplay; encrypted-media; picture-in-picture; screen-wake-lock; storage-access; remote-playback"
         allowfullscreen
       ></iframe>
     </main>
@@ -37,7 +37,7 @@
       (() => {
         const frame = document.getElementById('woody-app');
         const destination = new URL(frame.src);
-        const paths = new Set(['/', '/watch.html', '/users.html', '/sala.html', '/futebol.html', '/filmes.html', '/programas.html', '/resumos.html', '/login.html', '/device-limit.html']);
+        const paths = new Set(['/', '/watch.html', '/users.html', '/sala.html', '/futebol.html', '/filmes.html', '/programas.html', '/resumos.html', '/login.html', '/device-limit.html', '/tv.html']);
         const query = new URLSearchParams(window.location.search);
         const route = query.getAll('woody-path');
         query.delete('woody-path');
